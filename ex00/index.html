@@ -1,0 +1,27 @@
+
+<html>
+    <div
+        id="my_box_realtime"
+        style="background-color: red; position: absolute; right: 70px; bottom: 70px; min-width: 100px; min-height: 100px"
+    ></div>
+
+    <script type="text/javascript">
+        let my_box_realtime = document.getElementById("my_box_realtime");
+
+        let positionX = 70;
+        let positionY = 70;
+
+        let move = setInterval(() => {
+
+            if (positionX === 0 && positionY === 0) {
+                clearInterval(move);
+            }
+            else {
+                positionX--;
+                positionY--;
+                my_box_realtime.style.right = positionX + "px";
+                my_box_realtime.style.bottom = positionY + "px";
+            }
+        }, 500);
+    </script>
+</html>
